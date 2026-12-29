@@ -15,7 +15,7 @@ This repo is the result of **two incident drills**:
 | Detected by | `check.sh` and the logs | Azure (failed revision) and the pipeline (red in 26 s) |
 | Fix | `git revert` (3 min 22 s to restore) | Set the missing config and redeploy |
 
-> Built from the *RunIt Weekend: Ship, Break and Recover an App* lab, then extended after reader feedback.
+> Built from the *RunIt: Ship, Break and Recover an App* lab, then extended after reader feedback.
 
 ---
 
